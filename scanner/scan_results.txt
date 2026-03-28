@@ -1,0 +1,16 @@
+Scan results for scanme.nmap.org
+Open ports: [80, 22]
+
+========== Scan Report ==========
+Date & Time : 2026-03-28 17:35:37.320755
+Target      :  192.168.31.1
+Port Range  : 1 - 1024
+Open Ports  : []
+=================================
+
+========== Scan Report ==========
+Date & Time : 2026-03-28 17:36:28.195683
+Target      : scanme.nmap.org
+Port Range  : 20 - 100
+Open Ports  : [22, 80]
+=================================
