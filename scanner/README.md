@@ -21,4 +21,4 @@ The tool also helps identify potential security risks by detecting commonly vuln
 3. Enter target IP and port range
 
 ## Author
-Your Name
+Nishu
